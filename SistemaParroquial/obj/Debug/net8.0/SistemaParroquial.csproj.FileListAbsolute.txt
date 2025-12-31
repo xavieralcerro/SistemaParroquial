@@ -1,0 +1,8 @@
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.csproj.AssemblyReference.cache
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.AssemblyInfoInputs.cache
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.AssemblyInfo.cs
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.csproj.CoreCompileInputs.cache
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\xavie\source\repos\SistemaParroquial\SistemaParroquial\obj\Debug\net8.0\SistemaParroquial.MvcApplicationPartsAssemblyInfo.cache

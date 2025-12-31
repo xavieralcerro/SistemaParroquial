@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\sistemaparroquial.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\sistemaparroquial.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\controllers\\sacramentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\controllers\\sacramentoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\models\\bautismo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\models\\bautismo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Migrations\\20251231221539_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SistemaParroquial\\Migrations\\20251231221539_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|c:\\users\\xavie\\source\\repos\\sistemaparroquial\\sistemaparroquial\\models\\confirmacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40457830-F2BC-AB17-20C2-5BE8D4B6AB7C}|SistemaParroquial\\SistemaParroquial.csproj|solutionrelative:sistemaparroquial\\models\\confirmacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SacramentosController.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Controllers\\SacramentosController.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Controllers\\SacramentosController.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Controllers\\SacramentosController.cs",
+              "RelativeToolTip": "SistemaParroquial\\Controllers\\SacramentosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T22:40:22.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Controllers\\PersonasController.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "SistemaParroquial\\Controllers\\PersonasController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAswHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T22:39:34.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Program.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Program.cs",
+              "RelativeToolTip": "SistemaParroquial\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T21:41:56.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SistemaParroquial.csproj",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\SistemaParroquial.csproj",
+              "RelativeDocumentMoniker": "SistemaParroquial\\SistemaParroquial.csproj",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\SistemaParroquial.csproj",
+              "RelativeToolTip": "SistemaParroquial\\SistemaParroquial.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-31T21:37:44.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\WeatherForecast.cs",
+              "RelativeToolTip": "SistemaParroquial\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T21:53:53.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bautismo.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Models\\Bautismo.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Models\\Bautismo.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Models\\Bautismo.cs",
+              "RelativeToolTip": "SistemaParroquial\\Models\\Bautismo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T21:41:07.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Models\\Persona.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Models\\Persona.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Models\\Persona.cs",
+              "RelativeToolTip": "SistemaParroquial\\Models\\Persona.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T21:39:00.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SistemaParroquial\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T21:38:52.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SistemaParroquial\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T22:08:36.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251231221539_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Migrations\\20251231221539_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Migrations\\20251231221539_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Migrations\\20251231221539_InitialCreate.cs",
+              "RelativeToolTip": "SistemaParroquial\\Migrations\\20251231221539_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T22:15:40.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemaParroquial\\appsettings.json",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\appsettings.json",
+              "RelativeToolTip": "SistemaParroquial\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T22:09:21.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SistemaParroquial\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\appsettings.Development.json",
+              "RelativeToolTip": "SistemaParroquial\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T21:54:06.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Confirmacion.cs",
+              "DocumentMoniker": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Models\\Confirmacion.cs",
+              "RelativeDocumentMoniker": "SistemaParroquial\\Models\\Confirmacion.cs",
+              "ToolTip": "C:\\Users\\xavie\\source\\repos\\SistemaParroquial\\SistemaParroquial\\Models\\Confirmacion.cs",
+              "RelativeToolTip": "SistemaParroquial\\Models\\Confirmacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T21:38:39.716Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
